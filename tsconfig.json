@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+        "outDir": "./dist/",
+        "noImplicitAny": true,
+        "target": "es2024",
+        "allowJs": true,
+        "moduleResolution": "node"
+    }
+}
